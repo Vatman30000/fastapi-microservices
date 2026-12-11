@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!requirements.txt
+!__init__.py
+!main.py
+!database.py
+!schemas.py
