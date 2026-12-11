@@ -80,3 +80,13 @@ uv run --locked python -m scripts.smoke_test docker
 ```
 
 Both modes check the API and Swagger on dynamically allocated localhost ports. Local mode uses temporary SQLite files and restarts the Uvicorn processes. Docker mode builds both images and checks that the records survive a restart and container recreation with the same volumes. It removes its uniquely named containers, images, and volumes when finished.
+
+## Published Docker images
+
+- [ToDo Service](https://hub.docker.com/r/vatman30000/todo-service)
+- [Short URL Service](https://hub.docker.com/r/vatman30000/shorturl-service)
+
+```bash
+docker pull vatman30000/todo-service:latest
+docker pull vatman30000/shorturl-service:latest
+```
